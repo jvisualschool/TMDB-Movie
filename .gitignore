@@ -1,0 +1,16 @@
+# Security
+js/config.js
+
+# Task descriptions with secrets
+영화앱 작업요청_TMDB최고_젠스파크최고.txt
+README_젠스파크.md
+README_AG.md
+
+# OS files
+.DS_Store
+Thumbs.db
+
+
+# IDE files
+.vscode/
+.idea/
